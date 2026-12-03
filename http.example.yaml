@@ -1,0 +1,12 @@
+type: http
+name: http_default
+log_level: info
+format: |
+  {
+    "username": "CrowdSec",
+    "content": "{{range . -}}{{range .Decisions -}}🚨 CrowdSec banned {{.Value}} for {{.Duration}} - reason: {{.Scenario}} {{end -}}{{end -}}"
+  }
+url: https://discord.com/api/webhooks/REPLACE_ME
+method: POST
+headers:
+  Content-Type: application/json

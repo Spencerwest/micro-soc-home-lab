@@ -1,0 +1,10 @@
+loki.source.journal "pi_logs" {
+  forward_to = [loki.write.local.receiver]
+  labels     = { job = "systemd-journal" }
+}
+
+loki.write "local" {
+  endpoint {
+    url = "http://loki:3100/loki/api/v1/push"
+  }
+}
