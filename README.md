@@ -2,7 +2,7 @@
 
 A Raspberry Pi 5 (8GB) built into a small Security Operations Centre (SOC) for my home network. It does DNS filtering, metrics monitoring, central log collection, intrusion detection with automatic blocking, and alerts to Discord. I built it as hands-on practice for SOC and incident response work.
 
-![SOC Overview dashboard](dashboard.png.png)
+![SOC Overview dashboard](dashboard.png)
 
 ## Architecture
 
@@ -73,7 +73,7 @@ This repo contains no live credentials. The real CrowdSec notification config (`
 | `config.alloy` | Alloy pipeline from the systemd journal to Loki |
 | `profiles.yaml` | CrowdSec remediation profile with Discord notifications turned on |
 | `http.example.yaml` | Sanitised Discord notification template |
-| `dashboard.png.png` | SOC Overview dashboard |
+| `dashboard.png` | SOC Overview dashboard |
 
 ## Skills demonstrated
 
